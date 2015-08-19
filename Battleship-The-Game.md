@@ -4,5 +4,17 @@
 Team Leader: Kevin Truong
 Collaborator: Andy Huynh
 
-## Overview of the gameplay
+## Overview of the Gameplay
+
+
+## Game Screens and Flow
+
+
+## User Interface
+
+
+## Gameplay
+
+
+## Assests:
 
