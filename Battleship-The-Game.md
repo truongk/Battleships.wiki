@@ -15,7 +15,7 @@ Battleship is a guessing game played between two players. It was originally a pe
 
 
 ## Gameplay
-
+The game is played on four grids, two for each player. Each grid is 10x10 and the individual squares are labeled 
 
 ## Assests:
 
