@@ -49,3 +49,6 @@ game is to destroy all of the opponent’s ships.
 The assets needed for this game can be extremely basic as it was a game firstly made by pen and 
 
 paper. The assets needed are two 10x10 grids and cannon sounds.
+
+## Changelog:
+No changes were made for this wiki.
